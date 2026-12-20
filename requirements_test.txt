@@ -1,5 +1,5 @@
-pytest==8.3.4
-pytest-asyncio==0.24.0
-pytest-homeassistant-custom-component
+pytest-homeassistant-custom-component==0.13.375
 respx
-h11>=0.16.0 # transitive dependency pinned by Aikido Autofix to remediate a vulnerability
+curl_cffi>=0.15.0
+lxml>=4.9.0
+rapidfuzz>=3.0.0
